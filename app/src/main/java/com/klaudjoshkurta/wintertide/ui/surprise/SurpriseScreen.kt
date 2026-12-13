@@ -58,7 +58,7 @@ import com.klaudjoshkurta.wintertide.domain.model.SurpriseDetail
 import com.klaudjoshkurta.wintertide.ui.components.badgeColor
 import com.klaudjoshkurta.wintertide.ui.components.icon
 import com.klaudjoshkurta.wintertide.ui.components.labelRes
-import com.klaudjoshkurta.wintertide.ui.theme.ArchivoBlackFamily
+import com.klaudjoshkurta.wintertide.ui.theme.GoogleSansFamily
 import com.klaudjoshkurta.wintertide.ui.theme.HollyRed
 import com.klaudjoshkurta.wintertide.ui.theme.LocalNeoBrutalColors
 import com.klaudjoshkurta.wintertide.ui.theme.MintFrost
@@ -177,7 +177,7 @@ fun SurpriseScreen(
                     Spacer(modifier = Modifier.width(5.dp))
                     Text(
                         text = stringResource(R.string.december_day, surprise.day).uppercaseForDisplay(),
-                        fontFamily = ArchivoBlackFamily,
+                        fontFamily = GoogleSansFamily,
                         fontSize = 11.sp,
                         color = PureSnow,
                     )
@@ -441,7 +441,7 @@ fun SurpriseScreen(
                 Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                     Text(
                         text = stringResource(R.string.done_reading).uppercaseForDisplay(),
-                        fontFamily = ArchivoBlackFamily,
+                        fontFamily = GoogleSansFamily,
                         fontSize = 14.sp,
                         color = PureSnow,
                         modifier = Modifier.padding(vertical = 2.dp),

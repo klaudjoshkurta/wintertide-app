@@ -47,7 +47,7 @@ import com.klaudjoshkurta.wintertide.domain.model.CalendarFilter
 import com.klaudjoshkurta.wintertide.ui.components.AdventDoorTile
 import com.klaudjoshkurta.wintertide.ui.components.CountdownHeroCard
 import com.klaudjoshkurta.wintertide.ui.components.FestiveBurstOverlay
-import com.klaudjoshkurta.wintertide.ui.theme.ArchivoBlackFamily
+import com.klaudjoshkurta.wintertide.ui.theme.GoogleSansFamily
 import com.klaudjoshkurta.wintertide.ui.theme.HollyRed
 import com.klaudjoshkurta.wintertide.ui.theme.LocalNeoBrutalColors
 import com.klaudjoshkurta.wintertide.ui.theme.MintFrost
@@ -131,7 +131,7 @@ fun CalendarScreen(
                     Column(modifier = Modifier.weight(1f, fill = false)) {
                         Text(
                             text = stringResource(R.string.app_name).uppercaseForDisplay(),
-                            fontFamily = ArchivoBlackFamily,
+                            fontFamily = GoogleSansFamily,
                             fontSize = 32.sp,
                             lineHeight = 34.sp,
                             letterSpacing = (-0.5).sp,
@@ -161,7 +161,7 @@ fun CalendarScreen(
                                 R.string.calendar_year_badge,
                                 Calendar.getInstance().get(Calendar.YEAR) % 100,
                             ),
-                            fontFamily = ArchivoBlackFamily,
+                            fontFamily = GoogleSansFamily,
                             fontSize = 11.sp,
                             color = TinselYellow,
                         )

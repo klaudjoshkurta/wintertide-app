@@ -67,7 +67,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.klaudjoshkurta.wintertide.R
 import com.klaudjoshkurta.wintertide.domain.model.ThemeMode
 import com.klaudjoshkurta.wintertide.notifications.ReminderNotifier
-import com.klaudjoshkurta.wintertide.ui.theme.ArchivoBlackFamily
+import com.klaudjoshkurta.wintertide.ui.theme.GoogleSansFamily
 import com.klaudjoshkurta.wintertide.ui.theme.HollyRed
 import com.klaudjoshkurta.wintertide.ui.theme.LocalNeoBrutalColors
 import com.klaudjoshkurta.wintertide.ui.theme.MintFrost
@@ -180,7 +180,7 @@ fun SettingsScreen(
             item {
                 Text(
                     text = stringResource(R.string.settings_title).uppercaseForDisplay(),
-                    fontFamily = ArchivoBlackFamily,
+                    fontFamily = GoogleSansFamily,
                     fontSize = 28.sp,
                     lineHeight = 32.sp,
                     color = MaterialTheme.colorScheme.onBackground,
@@ -278,7 +278,7 @@ fun SettingsScreen(
                             ) {
                                 Text(
                                     text = formattedTime,
-                                    fontFamily = ArchivoBlackFamily,
+                                    fontFamily = GoogleSansFamily,
                                     fontSize = 12.sp,
                                     color = PitchInk,
                                 )
@@ -309,7 +309,7 @@ fun SettingsScreen(
                                 ) {
                                     Text(
                                         text = stringResource(R.string.settings_permission_button).uppercaseForDisplay(),
-                                        fontFamily = ArchivoBlackFamily,
+                                        fontFamily = GoogleSansFamily,
                                         fontSize = 11.sp,
                                         color = HollyRed,
                                     )
@@ -346,7 +346,7 @@ fun SettingsScreen(
                                     Spacer(modifier = Modifier.width(8.dp))
                                     Text(
                                         text = stringResource(R.string.settings_send_test).uppercaseForDisplay(),
-                                        fontFamily = ArchivoBlackFamily,
+                                        fontFamily = GoogleSansFamily,
                                         fontSize = 12.sp,
                                         color = PitchInk,
                                     )
@@ -424,7 +424,7 @@ fun SettingsScreen(
                                     ) {
                                         Text(
                                             text = label.uppercaseForDisplay(),
-                                            fontFamily = ArchivoBlackFamily,
+                                            fontFamily = GoogleSansFamily,
                                             fontSize = 11.sp,
                                             color = if (selected) PitchInk else MaterialTheme.colorScheme.onSurface,
                                         )
@@ -596,7 +596,7 @@ fun SettingsScreen(
                 ) {
                     Text(
                         text = stringResource(R.string.settings_save_time).uppercaseForDisplay(),
-                        fontFamily = ArchivoBlackFamily,
+                        fontFamily = GoogleSansFamily,
                         fontSize = 12.sp,
                         color = PureSnow,
                     )
@@ -637,7 +637,7 @@ fun SettingsScreen(
                 ) {
                     Text(
                         text = stringResource(R.string.settings_reset_confirm_yes).uppercaseForDisplay(),
-                        fontFamily = ArchivoBlackFamily,
+                        fontFamily = GoogleSansFamily,
                         fontSize = 12.sp,
                         color = PureSnow,
                     )
@@ -668,7 +668,7 @@ private fun StickerSectionLabel(
     ) {
         Text(
             text = text.uppercaseForDisplay(),
-            fontFamily = ArchivoBlackFamily,
+            fontFamily = GoogleSansFamily,
             fontSize = 11.sp,
             color = textColor,
         )

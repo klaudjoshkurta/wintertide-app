@@ -61,7 +61,7 @@ import androidx.compose.ui.unit.sp
 import com.klaudjoshkurta.wintertide.R
 import com.klaudjoshkurta.wintertide.domain.model.DailySurprise
 import com.klaudjoshkurta.wintertide.domain.model.DoorStyle
-import com.klaudjoshkurta.wintertide.ui.theme.ArchivoBlackFamily
+import com.klaudjoshkurta.wintertide.ui.theme.GoogleSansFamily
 import com.klaudjoshkurta.wintertide.ui.theme.HollyRed
 import com.klaudjoshkurta.wintertide.ui.theme.HollyRedBright
 import com.klaudjoshkurta.wintertide.ui.theme.LocalNeoBrutalColors
@@ -214,7 +214,7 @@ fun AdventDoorTile(
                         ) {
                             Text(
                                 text = stringResource(R.string.door_day_short, surprise.day),
-                                fontFamily = ArchivoBlackFamily,
+                                fontFamily = GoogleSansFamily,
                                 fontSize = 10.sp,
                                 color = PitchInk,
                             )
@@ -323,7 +323,7 @@ fun AdventDoorTile(
                             ) {
                                 Text(
                                     text = stringResource(R.string.door_today_sticker),
-                                    fontFamily = ArchivoBlackFamily,
+                                    fontFamily = GoogleSansFamily,
                                     fontSize = 8.sp,
                                     color = PitchInk,
                                 )
@@ -347,7 +347,7 @@ fun AdventDoorTile(
 
                     Text(
                         text = surprise.day.toString(),
-                        fontFamily = ArchivoBlackFamily,
+                        fontFamily = GoogleSansFamily,
                         fontSize = if (surprise.day == 25) 34.sp else 30.sp,
                         lineHeight = 32.sp,
                         color = inkOnTile,

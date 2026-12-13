@@ -43,7 +43,7 @@ import androidx.compose.ui.unit.sp
 import com.klaudjoshkurta.wintertide.R
 import com.klaudjoshkurta.wintertide.domain.model.CountdownState
 import com.klaudjoshkurta.wintertide.ui.util.uppercaseForDisplay
-import com.klaudjoshkurta.wintertide.ui.theme.ArchivoBlackFamily
+import com.klaudjoshkurta.wintertide.ui.theme.GoogleSansFamily
 import com.klaudjoshkurta.wintertide.ui.theme.CandyStripeProgressBar
 import com.klaudjoshkurta.wintertide.ui.theme.HollyRed
 import com.klaudjoshkurta.wintertide.ui.theme.LocalNeoBrutalColors
@@ -179,7 +179,7 @@ fun CountdownHeroCard(
                 ) {
                     Text(
                         text = stringResource(R.string.countdown_target_date),
-                        fontFamily = ArchivoBlackFamily,
+                        fontFamily = GoogleSansFamily,
                         fontSize = 11.sp,
                         color = HollyRed,
                     )
@@ -295,7 +295,7 @@ fun CountdownHeroCard(
                         Spacer(modifier = Modifier.width(5.dp))
                         Text(
                             text = stringResource(R.string.countdown_today_day, todayDay),
-                            fontFamily = ArchivoBlackFamily,
+                            fontFamily = GoogleSansFamily,
                             fontSize = 12.sp,
                             color = PitchInk,
                         )
@@ -341,7 +341,7 @@ private fun NeoDigitBlock(
             ) { target ->
                 Text(
                     text = target,
-                    fontFamily = ArchivoBlackFamily,
+                    fontFamily = GoogleSansFamily,
                     fontSize = 24.sp,
                     lineHeight = 26.sp,
                     color = textColor,

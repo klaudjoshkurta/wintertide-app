@@ -32,7 +32,7 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.klaudjoshkurta.wintertide.R
 import com.klaudjoshkurta.wintertide.domain.model.TimeRemaining
-import com.klaudjoshkurta.wintertide.ui.theme.ArchivoBlackFamily
+import com.klaudjoshkurta.wintertide.ui.theme.GoogleSansFamily
 import com.klaudjoshkurta.wintertide.ui.theme.HollyRed
 import com.klaudjoshkurta.wintertide.ui.theme.LocalNeoBrutalColors
 import com.klaudjoshkurta.wintertide.ui.theme.NeoBrutalButton
@@ -144,7 +144,7 @@ fun LockedDoorScreen(
                 ) {
                     Text(
                         text = stringResource(R.string.door_locked_cta).uppercaseForDisplay(),
-                        fontFamily = ArchivoBlackFamily,
+                        fontFamily = GoogleSansFamily,
                         fontSize = 12.sp,
                         color = PureSnow,
                     )

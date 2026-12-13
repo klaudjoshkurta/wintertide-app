@@ -51,7 +51,7 @@ import com.klaudjoshkurta.wintertide.R
 import com.klaudjoshkurta.wintertide.domain.model.Keepsake
 import com.klaudjoshkurta.wintertide.ui.components.badgeColor
 import com.klaudjoshkurta.wintertide.ui.components.labelRes
-import com.klaudjoshkurta.wintertide.ui.theme.ArchivoBlackFamily
+import com.klaudjoshkurta.wintertide.ui.theme.GoogleSansFamily
 import com.klaudjoshkurta.wintertide.ui.theme.HollyRed
 import com.klaudjoshkurta.wintertide.ui.theme.LocalNeoBrutalColors
 import com.klaudjoshkurta.wintertide.ui.theme.MintFrost
@@ -108,7 +108,7 @@ fun KeepsakesScreen(
                 Column(modifier = Modifier.padding(bottom = 4.dp)) {
                     Text(
                         text = stringResource(R.string.keepsakes_title).uppercaseForDisplay(),
-                        fontFamily = ArchivoBlackFamily,
+                        fontFamily = GoogleSansFamily,
                         fontSize = 28.sp,
                         lineHeight = 32.sp,
                         color = MaterialTheme.colorScheme.onBackground,
@@ -253,7 +253,7 @@ private fun KeepsakeRowCard(
                     ) {
                         Text(
                             text = stringResource(R.string.door_day_short, surprise.day),
-                            fontFamily = ArchivoBlackFamily,
+                            fontFamily = GoogleSansFamily,
                             fontSize = 9.sp,
                             color = PitchInk,
                         )
@@ -381,7 +381,7 @@ private fun EmptyKeepsakesCard(
             ) {
                 Text(
                     text = stringResource(R.string.keepsakes_browse_calendar).uppercaseForDisplay(),
-                    fontFamily = ArchivoBlackFamily,
+                    fontFamily = GoogleSansFamily,
                     fontSize = 12.sp,
                     color = PureSnow,
                 )
