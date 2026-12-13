@@ -1,6 +1,5 @@
 package com.klaudjoshkurta.wintertide.data.content
 
-import androidx.annotation.DrawableRes
 import com.klaudjoshkurta.wintertide.R
 import com.klaudjoshkurta.wintertide.domain.model.DailySurprise
 import com.klaudjoshkurta.wintertide.domain.model.DoorStyle
@@ -26,7 +25,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_01_story,
             quoteRes = R.string.day_01_quote,
             checklistRes = listOf(R.string.day_01_step_1, R.string.day_01_step_2, R.string.day_01_step_3),
-            artworkRes = R.drawable.img_winter_hero_1797179186955,
+            artworkRes = R.drawable.advent_01,
         ),
         DailySurprise(
             day = 2,
@@ -38,7 +37,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_02_story,
             quoteRes = R.string.day_02_quote,
             checklistRes = listOf(R.string.day_02_step_1, R.string.day_02_step_2, R.string.day_02_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.RECIPE),
+            artworkRes = R.drawable.advent_02,
         ),
         DailySurprise(
             day = 3,
@@ -50,7 +49,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_03_story,
             quoteRes = R.string.day_03_quote,
             checklistRes = listOf(R.string.day_03_step_1, R.string.day_03_step_2, R.string.day_03_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.KINDNESS),
+            artworkRes = R.drawable.advent_03,
         ),
         DailySurprise(
             day = 4,
@@ -62,7 +61,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_04_story,
             quoteRes = R.string.day_04_quote,
             checklistRes = listOf(R.string.day_04_step_1, R.string.day_04_step_2),
-            artworkRes = defaultArtwork(SurpriseCategory.STORY),
+            artworkRes = R.drawable.advent_04,
         ),
         DailySurprise(
             day = 5,
@@ -74,7 +73,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_05_story,
             quoteRes = R.string.day_05_quote,
             checklistRes = listOf(R.string.day_05_step_1, R.string.day_05_step_2, R.string.day_05_step_3),
-            artworkRes = R.drawable.img_surprise_star_1797179187383,
+            artworkRes = R.drawable.advent_05,
         ),
         DailySurprise(
             day = 6,
@@ -86,7 +85,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_06_story,
             quoteRes = R.string.day_06_quote,
             checklistRes = listOf(R.string.day_06_step_1, R.string.day_06_step_2, R.string.day_06_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.RECIPE),
+            artworkRes = R.drawable.advent_06,
         ),
         DailySurprise(
             day = 7,
@@ -98,7 +97,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_07_story,
             quoteRes = R.string.day_07_quote,
             checklistRes = listOf(R.string.day_07_step_1, R.string.day_07_step_2, R.string.day_07_step_3),
-            artworkRes = R.drawable.img_winter_hero_1797179186955,
+            artworkRes = R.drawable.advent_07,
         ),
         DailySurprise(
             day = 8,
@@ -110,7 +109,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_08_story,
             quoteRes = R.string.day_08_quote,
             checklistRes = listOf(R.string.day_08_step_1, R.string.day_08_step_2),
-            artworkRes = defaultArtwork(SurpriseCategory.KINDNESS),
+            artworkRes = R.drawable.advent_08,
         ),
         DailySurprise(
             day = 9,
@@ -122,7 +121,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_09_story,
             quoteRes = R.string.day_09_quote,
             checklistRes = listOf(R.string.day_09_step_1, R.string.day_09_step_2, R.string.day_09_step_3),
-            artworkRes = R.drawable.img_surprise_star_1797179187383,
+            artworkRes = R.drawable.advent_09,
         ),
         DailySurprise(
             day = 10,
@@ -134,7 +133,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_10_story,
             quoteRes = R.string.day_10_quote,
             checklistRes = listOf(R.string.day_10_step_1, R.string.day_10_step_2, R.string.day_10_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.RECIPE),
+            artworkRes = R.drawable.advent_10,
         ),
         DailySurprise(
             day = 11,
@@ -146,7 +145,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_11_story,
             quoteRes = R.string.day_11_quote,
             checklistRes = listOf(R.string.day_11_step_1, R.string.day_11_step_2),
-            artworkRes = R.drawable.img_winter_hero_1797179186955,
+            artworkRes = R.drawable.advent_11,
         ),
         DailySurprise(
             day = 12,
@@ -158,7 +157,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_12_story,
             quoteRes = R.string.day_12_quote,
             checklistRes = listOf(R.string.day_12_step_1, R.string.day_12_step_2, R.string.day_12_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.ACTIVITY),
+            artworkRes = R.drawable.advent_12,
         ),
         DailySurprise(
             day = 13,
@@ -170,7 +169,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_13_story,
             quoteRes = R.string.day_13_quote,
             checklistRes = listOf(R.string.day_13_step_1, R.string.day_13_step_2, R.string.day_13_step_3),
-            artworkRes = R.drawable.img_surprise_star_1797179187383,
+            artworkRes = R.drawable.advent_13,
         ),
         DailySurprise(
             day = 14,
@@ -182,7 +181,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_14_story,
             quoteRes = R.string.day_14_quote,
             checklistRes = listOf(R.string.day_14_step_1, R.string.day_14_step_2, R.string.day_14_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.RECIPE),
+            artworkRes = R.drawable.advent_14,
         ),
         DailySurprise(
             day = 15,
@@ -194,7 +193,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_15_story,
             quoteRes = R.string.day_15_quote,
             checklistRes = listOf(R.string.day_15_step_1, R.string.day_15_step_2, R.string.day_15_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.KINDNESS),
+            artworkRes = R.drawable.advent_15,
         ),
         DailySurprise(
             day = 16,
@@ -206,7 +205,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_16_story,
             quoteRes = R.string.day_16_quote,
             checklistRes = listOf(R.string.day_16_step_1, R.string.day_16_step_2, R.string.day_16_step_3),
-            artworkRes = R.drawable.img_surprise_cozy_1797179189556,
+            artworkRes = R.drawable.advent_16,
         ),
         DailySurprise(
             day = 17,
@@ -218,7 +217,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_17_story,
             quoteRes = R.string.day_17_quote,
             checklistRes = listOf(R.string.day_17_step_1, R.string.day_17_step_2, R.string.day_17_step_3),
-            artworkRes = R.drawable.img_surprise_cozy_1797179189556,
+            artworkRes = R.drawable.advent_17,
         ),
         DailySurprise(
             day = 18,
@@ -230,7 +229,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_18_story,
             quoteRes = R.string.day_18_quote,
             checklistRes = listOf(R.string.day_18_step_1, R.string.day_18_step_2, R.string.day_18_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.RECIPE),
+            artworkRes = R.drawable.advent_18,
         ),
         DailySurprise(
             day = 19,
@@ -242,7 +241,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_19_story,
             quoteRes = R.string.day_19_quote,
             checklistRes = listOf(R.string.day_19_step_1, R.string.day_19_step_2),
-            artworkRes = defaultArtwork(SurpriseCategory.KINDNESS),
+            artworkRes = R.drawable.advent_19,
         ),
         DailySurprise(
             day = 20,
@@ -254,7 +253,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_20_story,
             quoteRes = R.string.day_20_quote,
             checklistRes = listOf(R.string.day_20_step_1, R.string.day_20_step_2),
-            artworkRes = R.drawable.img_surprise_star_1797179187383,
+            artworkRes = R.drawable.advent_20,
         ),
         DailySurprise(
             day = 21,
@@ -266,7 +265,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_21_story,
             quoteRes = R.string.day_21_quote,
             checklistRes = listOf(R.string.day_21_step_1, R.string.day_21_step_2, R.string.day_21_step_3),
-            artworkRes = R.drawable.img_winter_hero_1797179186955,
+            artworkRes = R.drawable.advent_21,
         ),
         DailySurprise(
             day = 22,
@@ -278,7 +277,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_22_story,
             quoteRes = R.string.day_22_quote,
             checklistRes = listOf(R.string.day_22_step_1, R.string.day_22_step_2, R.string.day_22_step_3),
-            artworkRes = defaultArtwork(SurpriseCategory.RECIPE),
+            artworkRes = R.drawable.advent_22,
         ),
         DailySurprise(
             day = 23,
@@ -290,7 +289,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_23_story,
             quoteRes = R.string.day_23_quote,
             checklistRes = listOf(R.string.day_23_step_1, R.string.day_23_step_2),
-            artworkRes = defaultArtwork(SurpriseCategory.KINDNESS),
+            artworkRes = R.drawable.advent_23,
         ),
         DailySurprise(
             day = 24,
@@ -302,7 +301,7 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_24_story,
             quoteRes = R.string.day_24_quote,
             checklistRes = listOf(R.string.day_24_step_1, R.string.day_24_step_2, R.string.day_24_step_3),
-            artworkRes = R.drawable.img_surprise_cozy_1797179189556,
+            artworkRes = R.drawable.advent_24,
         ),
         DailySurprise(
             day = 25,
@@ -314,16 +313,8 @@ class AdventContentDataSource @Inject constructor() {
             storyRes = R.string.day_25_story,
             quoteRes = R.string.day_25_quote,
             checklistRes = listOf(R.string.day_25_step_1, R.string.day_25_step_2, R.string.day_25_step_3),
-            artworkRes = R.drawable.img_surprise_star_1797179187383,
+            artworkRes = R.drawable.advent_25,
         ),
     )
 
-    @DrawableRes
-    private fun defaultArtwork(category: SurpriseCategory): Int = when (category) {
-        SurpriseCategory.RECIPE -> R.drawable.img_surprise_recipe_1797179187365
-        SurpriseCategory.ACTIVITY -> R.drawable.img_surprise_cozy_1797179189556
-        SurpriseCategory.STORY -> R.drawable.img_winter_hero_1797179186955
-        SurpriseCategory.KINDNESS -> R.drawable.img_surprise_cozy_1797179189556
-        SurpriseCategory.MUSIC -> R.drawable.img_surprise_star_1797179187383
-    }
 }
