@@ -30,6 +30,7 @@ import androidx.compose.material.icons.rounded.Schedule
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -39,7 +40,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.rotate
-import androidx.compose.ui.draw.scale
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
@@ -49,11 +54,13 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.klaudjoshkurta.wintertide.R
+import com.klaudjoshkurta.wintertide.data.content.AdventContentDataSource
 import com.klaudjoshkurta.wintertide.domain.model.SurpriseDetail
 import com.klaudjoshkurta.wintertide.ui.components.badgeColor
 import com.klaudjoshkurta.wintertide.ui.components.icon
@@ -69,6 +76,7 @@ import com.klaudjoshkurta.wintertide.ui.theme.PinePop
 import com.klaudjoshkurta.wintertide.ui.theme.PitchInk
 import com.klaudjoshkurta.wintertide.ui.theme.PureSnow
 import com.klaudjoshkurta.wintertide.ui.theme.TinselYellow
+import com.klaudjoshkurta.wintertide.ui.theme.WintertideTheme
 import com.klaudjoshkurta.wintertide.ui.theme.neoBrutal
 import com.klaudjoshkurta.wintertide.ui.util.uppercaseForDisplay
 
@@ -119,17 +127,42 @@ fun SurpriseScreen(
         ?.let { stringResource(R.string.duration_minutes, it) }
         ?: stringResource(R.string.duration_all_day)
 
-    Column(modifier = modifier.fillMaxSize()) {
-        // Top bar: back button plus the day and category stickers
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState()),
+    ) {
+        // Edge-to-edge artwork, drawn under the status bar, with the back button on top
+        Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(start = 14.dp, end = 18.dp, top = 12.dp, bottom = 10.dp),
+                .height(340.dp),
         ) {
+            Image(
+                painter = painterResource(id = surprise.artworkRes),
+                contentDescription = title,
+                contentScale = ContentScale.Crop,
+                modifier = Modifier.matchParentSize(),
+            )
+
+            // Soft scrim so the status bar icons and back button stay readable on any artwork
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(120.dp)
+                    .background(
+                        Brush.verticalGradient(
+                            colors = listOf(Color.Black.copy(alpha = 0.45f), Color.Transparent),
+                        ),
+                    ),
+            )
+
             Box(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier
+                    .align(Alignment.TopStart)
+                    .windowInsetsPadding(WindowInsets.statusBars)
+                    .padding(start = 14.dp, top = 12.dp)
                     .size(48.dp)
                     .padding(end = 3.dp, bottom = 3.dp)
                     .neoBrutal(
@@ -148,11 +181,50 @@ fun SurpriseScreen(
                     modifier = Modifier.size(22.dp),
                 )
             }
-            Spacer(modifier = Modifier.width(14.dp))
+
             Row(
-                modifier = Modifier.weight(1f),
-                horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .align(Alignment.BottomEnd)
+                    .padding(12.dp)
+                    .clip(RoundedCornerShape(6.dp))
+                    .background(TinselYellow)
+                    .border(2.dp, PitchInk, RoundedCornerShape(6.dp))
+                    .padding(horizontal = 8.dp, vertical = 3.dp),
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Schedule,
+                    contentDescription = null,
+                    tint = PitchInk,
+                    modifier = Modifier.size(12.dp),
+                )
+                Spacer(modifier = Modifier.width(4.dp))
+                Text(
+                    text = durationLabel.uppercaseForDisplay(),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = PitchInk,
+                )
+            }
+        }
+
+        // Hard ink rule where the artwork meets the content
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(3.dp)
+                .background(brutal.ink),
+        )
+
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 18.dp)
+                .padding(top = 16.dp, bottom = 26.dp),
+        ) {
+            // Day and category stickers
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
@@ -182,7 +254,7 @@ fun SurpriseScreen(
                         color = PureSnow,
                     )
                 }
-    
+
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier
@@ -205,81 +277,21 @@ fun SurpriseScreen(
                     )
                 }
             }
-        }
 
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .weight(1f)
-                .verticalScroll(rememberScrollState())
-                .padding(horizontal = 18.dp)
-                .padding(top = 4.dp, bottom = 26.dp),
-        ) {
-            // Hard-bordered polaroid artwork frame
-            NeoBrutalBox(
-                backgroundColor = PureSnow,
-                cornerRadius = 12.dp,
-                borderWidth = 3.dp,
-                shadowOffset = 5.dp,
-                modifier = Modifier.fillMaxWidth(),
-            ) {
-                Column(modifier = Modifier.padding(8.dp)) {
-                    Box(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(240.dp)
-                            .clip(RoundedCornerShape(8.dp))
-                            .border(2.dp, PitchInk, RoundedCornerShape(8.dp)),
-                    ) {
-                        Image(
-                            painter = painterResource(id = surprise.artworkRes),
-                            contentDescription = title,
-                            contentScale = ContentScale.Crop,
-                            modifier = Modifier
-                                .matchParentSize()
-                                .scale(1.07f),
-                        )
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            modifier = Modifier
-                                .align(Alignment.BottomEnd)
-                                .padding(8.dp)
-                                .clip(RoundedCornerShape(6.dp))
-                                .background(TinselYellow)
-                                .border(2.dp, PitchInk, RoundedCornerShape(6.dp))
-                                .padding(horizontal = 8.dp, vertical = 3.dp),
-                        ) {
-                            Icon(
-                                imageVector = Icons.Rounded.Schedule,
-                                contentDescription = null,
-                                tint = PitchInk,
-                                modifier = Modifier.size(12.dp),
-                            )
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Text(
-                                text = durationLabel.uppercaseForDisplay(),
-                                style = MaterialTheme.typography.labelSmall,
-                                color = PitchInk,
-                            )
-                        }
-                    }
-    
-                    Spacer(modifier = Modifier.height(10.dp))
-    
-                    Text(
-                        text = title.uppercaseForDisplay(),
-                        style = MaterialTheme.typography.headlineMedium,
-                        color = PitchInk,
-                    )
-                    Spacer(modifier = Modifier.height(3.dp))
-                    Text(
-                        text = stringResource(surprise.subtitleRes),
-                        style = MaterialTheme.typography.titleSmall,
-                        color = HollyRed,
-                    )
-                }
-            }
-    
+            Spacer(modifier = Modifier.height(14.dp))
+
+            Text(
+                text = title.uppercaseForDisplay(),
+                style = MaterialTheme.typography.headlineMedium,
+                color = MaterialTheme.colorScheme.onBackground,
+            )
+            Spacer(modifier = Modifier.height(3.dp))
+            Text(
+                text = stringResource(surprise.subtitleRes),
+                style = MaterialTheme.typography.titleSmall,
+                color = HollyRed,
+            )
+
             Spacer(modifier = Modifier.height(16.dp))
     
             Text(
@@ -448,6 +460,25 @@ fun SurpriseScreen(
                     )
                 }
             }
+        }
+    }
+}
+
+@Preview(name = "Surprise Detail", widthDp = 393, heightDp = 852)
+@Composable
+private fun SurpriseScreenPreview() {
+    WintertideTheme {
+        Surface(color = MaterialTheme.colorScheme.background) {
+            SurpriseScreen(
+                detail = SurpriseDetail(
+                    surprise = AdventContentDataSource().surprises.first(),
+                    isFavorite = true,
+                    checkedIndices = setOf(0),
+                ),
+                onToggleFavorite = {},
+                onToggleChecklistItem = {},
+                onBack = {},
+            )
         }
     }
 }
