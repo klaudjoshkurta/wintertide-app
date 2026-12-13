@@ -1,0 +1,141 @@
+<resources>
+    <string name="app_name">Wintertide</string>
+
+    <!-- Navigation -->
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_keepsakes">Keepsakes</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Hero & Countdown -->
+    <string name="countdown_heading">Christmas Countdown</string>
+    <string name="countdown_days">Days</string>
+    <string name="countdown_hours">Hours</string>
+    <string name="countdown_minutes">Mins</string>
+    <string name="countdown_seconds">Secs</string>
+    <string name="merry_christmas_title">Merry Christmas</string>
+    <string name="merry_christmas_subtitle">All twenty-five cozy surprises are glowing and ready to enjoy.</string>
+    <string name="progress_label">%1$d of 25 doors opened</string>
+    <string name="open_todays_door">Open Day %1$d</string>
+    <string name="today_badge">Today</string>
+    <string name="next_door_countdown">Day %1$d unlocks in %2$s</string>
+    <string name="preview_banner">Preview mode on — all 25 doors are openable</string>
+
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_ready">Ready</string>
+    <string name="filter_opened">Opened</string>
+    <string name="filter_favorites">Saved</string>
+
+    <!-- Door & Reveal -->
+    <string name="door_locked_title">Patience, it\'s almost time</string>
+    <string name="door_locked_message">Door %1$d unlocks on December %1$d in %2$s. Want to peek early? Enable Preview All Doors in Settings.</string>
+    <string name="door_locked_cta">Got it</string>
+    <string name="door_open_settings">Open Settings</string>
+    <string name="favorite_add">Save Keepsake</string>
+    <string name="favorite_remove">Saved</string>
+    <string name="share_surprise">Share</string>
+    <string name="checklist_heading">Cozy Checklist</string>
+    <string name="done_reading">Close Door</string>
+    <string name="navigate_back">Back</string>
+    <string name="december_day">December %1$d</string>
+
+    <!-- Keepsakes -->
+    <string name="keepsakes_title">Winter Keepsakes</string>
+    <string name="keepsakes_subtitle">Your opened surprises and saved holiday moments</string>
+    <string name="keepsakes_tab_saved">Saved (%1$d)</string>
+    <string name="keepsakes_tab_opened">Opened (%1$d)</string>
+    <string name="keepsakes_empty_saved_title">No saved keepsakes yet</string>
+    <string name="keepsakes_empty_saved_body">Tap the heart inside any surprise door to keep your favorite recipes, stories, and traditions close.</string>
+    <string name="keepsakes_empty_opened_title">Your first surprise awaits</string>
+    <string name="keepsakes_empty_opened_body">Head over to the Calendar tab and tap a glowing door to unwrap your first holiday surprise.</string>
+    <string name="keepsakes_browse_calendar">Go to Calendar</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cozy Preferences</string>
+    <string name="settings_notifications_section">Daily Reminders</string>
+    <string name="settings_reminder_toggle">Daily Surprise Reminder</string>
+    <string name="settings_reminder_desc">Receive a warm local notification each day to open your next advent door.</string>
+    <string name="settings_reminder_time">Reminder Time</string>
+    <string name="settings_send_test">Send Test Notification</string>
+    <string name="settings_test_sent">Test notification sent! Check your notification shade.</string>
+    <string name="settings_permission_needed">Notification permission required to deliver daily reminders.</string>
+    <string name="settings_permission_button">Grant Permission</string>
+    <string name="settings_appearance_section">Atmosphere &amp; Theme</string>
+    <string name="settings_theme_label">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Frosty Light</string>
+    <string name="settings_theme_dark">Candlelight</string>
+    <string name="settings_snowfall_toggle">Gentle Snowfall</string>
+    <string name="settings_snowfall_desc">Soft falling snowflakes drifting across the calendar.</string>
+    <string name="settings_calendar_section">Calendar Options</string>
+    <string name="settings_preview_toggle">Preview All Doors</string>
+    <string name="settings_preview_desc">Unlock all 25 doors immediately regardless of today\'s date.</string>
+    <string name="settings_reset_doors">Reset Opened Doors</string>
+    <string name="settings_reset_desc">Close all doors and clear checklist progress to start fresh.</string>
+    <string name="settings_reset_confirm_title">Reset your advent calendar?</string>
+    <string name="settings_reset_confirm_body">All opened doors, saved keepsakes, and checklist checkmarks will be cleared so you can unwrap every day again.</string>
+    <string name="settings_reset_confirm_yes">Reset</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_save_time">Set Time</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Daily Advent Reminders</string>
+    <string name="notif_channel_desc">Festive daily nudges when a new Christmas calendar door is ready to open.</string>
+    <string name="notif_title">A new Wintertide door is ready</string>
+    <string name="notif_body_day">December %1$d is here! Tap to unwrap \"%2$s\".</string>
+    <string name="notif_body_christmas">Merry Christmas! Unwrap the grand finale surprise inside Door 25.</string>
+    <string name="notif_body_generic">Your cozy Christmas calendar is waiting with a warm winter surprise.</string>
+    <string name="notif_test_title">Wintertide preview reminder</string>
+    <string name="notif_test_body">Your daily festive notification is working! Warm tea and surprises await.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_subtitle">Advent calendar · 25 surprises</string>
+    <string name="calendar_year_badge">★ DEC \'%1$02d</string>
+    <string name="calendar_empty_title">No doors here yet</string>
+    <string name="calendar_empty_body">Open or save a surprise to see it appear.</string>
+
+    <!-- Door tile -->
+    <string name="door_day_short">DEC %1$d</string>
+    <string name="door_today_sticker">TODAY!</string>
+    <string name="door_christmas_label">XMAS ★</string>
+    <string name="door_open_label">OPEN →</string>
+    <string name="door_cd_opened">December %1$d door, opened: %2$s</string>
+    <string name="door_cd_today">December %1$d door, today\'s surprise, ready to open</string>
+    <string name="door_cd_ready">December %1$d door, ready to open</string>
+    <string name="door_cd_locked">December %1$d door, locked</string>
+
+    <!-- Countdown -->
+    <string name="countdown_next_door">D%1$d · %2$s</string>
+    <string name="countdown_target_date">DEC 25</string>
+    <string name="countdown_today_day">DAY %1$d</string>
+
+    <!-- Short durations -->
+    <string name="time_days_short">%1$dd</string>
+    <string name="time_days_hours_short">%1$dd %2$dh</string>
+    <string name="time_hours_minutes_short">%1$dh %2$dm</string>
+    <string name="time_minutes_short">%1$dm</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_all_day">All day</string>
+
+    <!-- Surprise categories -->
+    <string name="category_recipe">Cozy recipe</string>
+    <string name="category_activity">Winter ritual</string>
+    <string name="category_story">Story &amp; poem</string>
+    <string name="category_kindness">Kindness deed</string>
+    <string name="category_music">Carols &amp; joy</string>
+
+    <!-- Surprise sharing -->
+    <string name="share_header">Wintertide · December %1$d</string>
+    <string name="share_subject">Wintertide Day %1$d: %2$s</string>
+
+    <!-- Keepsakes -->
+    <string name="keepsake_steps_done">%1$d/%2$d done</string>
+
+    <!-- Settings feedback -->
+    <string name="settings_theme_option_system">System</string>
+    <string name="settings_theme_option_light">Light</string>
+    <string name="settings_theme_option_dark">Dark</string>
+    <string name="settings_permission_declined">Notification permission declined — enable it in system settings anytime.</string>
+    <string name="settings_test_unavailable">Enable notifications in system settings to test alerts.</string>
+    <string name="settings_reset_done">Calendar reset — all 25 doors wrapped anew</string>
+</resources>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wintertide</string>
+
+    <!-- Navigation -->
+    <string name="nav_calendar">Ημερολόγιο</string>
+    <string name="nav_keepsakes">Αναμνήσεις</string>
+    <string name="nav_settings">Ρυθμίσεις</string>
+
+    <!-- Hero & Countdown -->
+    <string name="countdown_heading">Μέχρι τα Χριστούγεννα</string>
+    <string name="countdown_days">Μέρες</string>
+    <string name="countdown_hours">Ώρες</string>
+    <string name="countdown_minutes">Λεπτά</string>
+    <string name="countdown_seconds">Δεύτ.</string>
+    <string name="merry_christmas_title">Καλά Χριστούγεννα</string>
+    <string name="merry_christmas_subtitle">Και οι είκοσι πέντε ζεστές εκπλήξεις λάμπουν και σας περιμένουν.</string>
+    <string name="progress_label">%1$d από 25 πόρτες ανοιχτές</string>
+    <string name="open_todays_door">Άνοιξε τη μέρα %1$d</string>
+    <string name="today_badge">Σήμερα</string>
+    <string name="next_door_countdown">Η μέρα %1$d ανοίγει σε %2$s</string>
+    <string name="preview_banner">Λειτουργία προεπισκόπησης — ανοίγουν και οι 25 πόρτες</string>
+
+    <!-- Filters -->
+    <string name="filter_all">Όλες</string>
+    <string name="filter_ready">Έτοιμες</string>
+    <string name="filter_opened">Ανοιχτές</string>
+    <string name="filter_favorites">Αποθηκευμένες</string>
+
+    <!-- Door & Reveal -->
+    <string name="door_locked_title">Υπομονή, σχεδόν ήρθε η ώρα</string>
+    <string name="door_locked_message">Η πόρτα %1$d ανοίγει στις %1$d Δεκεμβρίου, σε %2$s. Θέλετε να κρυφοκοιτάξετε νωρίτερα; Ενεργοποιήστε την Προεπισκόπηση όλων των θυρών στις Ρυθμίσεις.</string>
+    <string name="door_locked_cta">Εντάξει</string>
+    <string name="door_open_settings">Άνοιγμα ρυθμίσεων</string>
+    <string name="favorite_add">Αποθήκευση</string>
+    <string name="favorite_remove">Αποθηκεύτηκε</string>
+    <string name="share_surprise">Κοινοποίηση</string>
+    <string name="checklist_heading">Ζεστή λίστα</string>
+    <string name="done_reading">Κλείσιμο πόρτας</string>
+    <string name="navigate_back">Πίσω</string>
+    <string name="december_day">%1$d Δεκεμβρίου</string>
+
+    <!-- Keepsakes -->
+    <string name="keepsakes_title">Χειμωνιάτικες αναμνήσεις</string>
+    <string name="keepsakes_subtitle">Οι εκπλήξεις που ανοίξατε και οι γιορτινές στιγμές που κρατήσατε</string>
+    <string name="keepsakes_tab_saved">Αποθηκευμένες (%1$d)</string>
+    <string name="keepsakes_tab_opened">Ανοιχτές (%1$d)</string>
+    <string name="keepsakes_empty_saved_title">Καμία αποθηκευμένη ανάμνηση ακόμα</string>
+    <string name="keepsakes_empty_saved_body">Πατήστε την καρδιά μέσα σε οποιαδήποτε πόρτα για να κρατάτε κοντά σας τις αγαπημένες σας συνταγές, ιστορίες και παραδόσεις.</string>
+    <string name="keepsakes_empty_opened_title">Η πρώτη σας έκπληξη περιμένει</string>
+    <string name="keepsakes_empty_opened_body">Πηγαίνετε στην καρτέλα Ημερολόγιο και πατήστε μια φωτεινή πόρτα για να ανοίξετε την πρώτη σας γιορτινή έκπληξη.</string>
+    <string name="keepsakes_browse_calendar">Μετάβαση στο ημερολόγιο</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_notifications_section">Καθημερινές υπενθυμίσεις</string>
+    <string name="settings_reminder_toggle">Καθημερινή υπενθύμιση έκπληξης</string>
+    <string name="settings_reminder_desc">Λάβετε κάθε μέρα μια ζεστή ειδοποίηση για να ανοίξετε την επόμενη πόρτα του ημερολογίου.</string>
+    <string name="settings_reminder_time">Ώρα υπενθύμισης</string>
+    <string name="settings_send_test">Αποστολή δοκιμαστικής ειδοποίησης</string>
+    <string name="settings_test_sent">Η δοκιμαστική ειδοποίηση στάλθηκε! Ελέγξτε την περιοχή ειδοποιήσεων.</string>
+    <string name="settings_permission_needed">Απαιτείται άδεια ειδοποιήσεων για τις καθημερινές υπενθυμίσεις.</string>
+    <string name="settings_permission_button">Παραχώρηση άδειας</string>
+    <string name="settings_appearance_section">Ατμόσφαιρα &amp; θέμα</string>
+    <string name="settings_theme_label">Εμφάνιση</string>
+    <string name="settings_theme_system">Σύστημα</string>
+    <string name="settings_theme_light">Παγωμένο φως</string>
+    <string name="settings_theme_dark">Φως κεριού</string>
+    <string name="settings_snowfall_toggle">Απαλή χιονόπτωση</string>
+    <string name="settings_snowfall_desc">Απαλές νιφάδες χιονιού που πέφτουν πάνω από το ημερολόγιο.</string>
+    <string name="settings_calendar_section">Επιλογές ημερολογίου</string>
+    <string name="settings_preview_toggle">Προεπισκόπηση όλων των θυρών</string>
+    <string name="settings_preview_desc">Ξεκλειδώστε αμέσως και τις 25 πόρτες, ανεξάρτητα από τη σημερινή ημερομηνία.</string>
+    <string name="settings_reset_doors">Επαναφορά ανοιχτών θυρών</string>
+    <string name="settings_reset_desc">Κλείστε όλες τις πόρτες και διαγράψτε την πρόοδο των λιστών για να ξεκινήσετε από την αρχή.</string>
+    <string name="settings_reset_confirm_title">Επαναφορά του ημερολογίου;</string>
+    <string name="settings_reset_confirm_body">Όλες οι ανοιχτές πόρτες, οι αποθηκευμένες αναμνήσεις και τα τσεκαρίσματα των λιστών θα διαγραφούν, ώστε να ανοίξετε ξανά κάθε μέρα.</string>
+    <string name="settings_reset_confirm_yes">Επαναφορά</string>
+    <string name="settings_cancel">Ακύρωση</string>
+    <string name="settings_save_time">Ορισμός ώρας</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Καθημερινές υπενθυμίσεις ημερολογίου</string>
+    <string name="notif_channel_desc">Γιορτινές καθημερινές υπενθυμίσεις όταν μια νέα πόρτα του χριστουγεννιάτικου ημερολογίου είναι έτοιμη.</string>
+    <string name="notif_title">Μια νέα πόρτα Wintertide είναι έτοιμη</string>
+    <string name="notif_body_day">Έφτασε η %1$d Δεκεμβρίου! Πατήστε για να ανοίξετε το «%2$s».</string>
+    <string name="notif_body_christmas">Καλά Χριστούγεννα! Ανοίξτε τη μεγάλη τελική έκπληξη πίσω από την πόρτα 25.</string>
+    <string name="notif_body_generic">Το ζεστό χριστουγεννιάτικο ημερολόγιό σας σας περιμένει με μια χειμωνιάτικη έκπληξη.</string>
+    <string name="notif_test_title">Δοκιμαστική υπενθύμιση Wintertide</string>
+    <string name="notif_test_body">Η καθημερινή γιορτινή ειδοποίηση λειτουργεί! Ζεστό τσάι και εκπλήξεις σας περιμένουν.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_subtitle">Ημερολόγιο αναμονής · 25 εκπλήξεις</string>
+    <string name="calendar_year_badge">★ ΔΕΚ \'%1$02d</string>
+    <string name="calendar_empty_title">Δεν υπάρχουν πόρτες εδώ ακόμα</string>
+    <string name="calendar_empty_body">Ανοίξτε ή αποθηκεύστε μια έκπληξη για να εμφανιστεί εδώ.</string>
+
+    <!-- Door tile -->
+    <string name="door_day_short">ΔΕΚ %1$d</string>
+    <string name="door_today_sticker">ΣΗΜΕΡΑ!</string>
+    <string name="door_christmas_label">ΓΙΟΡΤΗ ★</string>
+    <string name="door_open_label">ΑΝΟΙΞΕ →</string>
+    <string name="door_cd_opened">Πόρτα %1$d Δεκεμβρίου, ανοιχτή: %2$s</string>
+    <string name="door_cd_today">Πόρτα %1$d Δεκεμβρίου, η σημερινή έκπληξη, έτοιμη να ανοίξει</string>
+    <string name="door_cd_ready">Πόρτα %1$d Δεκεμβρίου, έτοιμη να ανοίξει</string>
+    <string name="door_cd_locked">Πόρτα %1$d Δεκεμβρίου, κλειδωμένη</string>
+
+    <!-- Countdown -->
+    <string name="countdown_next_door">Μ%1$d · %2$s</string>
+    <string name="countdown_target_date">25 ΔΕΚ</string>
+    <string name="countdown_today_day">ΜΕΡΑ %1$d</string>
+
+    <!-- Short durations -->
+    <string name="time_days_short">%1$dμ</string>
+    <string name="time_days_hours_short">%1$dμ %2$dώ</string>
+    <string name="time_hours_minutes_short">%1$dώ %2$dλ</string>
+    <string name="time_minutes_short">%1$dλ</string>
+    <string name="duration_minutes">%1$d λεπτά</string>
+    <string name="duration_all_day">Όλη μέρα</string>
+
+    <!-- Surprise categories -->
+    <string name="category_recipe">Ζεστή συνταγή</string>
+    <string name="category_activity">Χειμωνιάτικο τελετουργικό</string>
+    <string name="category_story">Ιστορία &amp; ποίημα</string>
+    <string name="category_kindness">Πράξη καλοσύνης</string>
+    <string name="category_music">Κάλαντα &amp; χαρά</string>
+
+    <!-- Surprise sharing -->
+    <string name="share_header">Wintertide · %1$d Δεκεμβρίου</string>
+    <string name="share_subject">Wintertide, μέρα %1$d: %2$s</string>
+
+    <!-- Keepsakes -->
+    <string name="keepsake_steps_done">%1$d/%2$d ολοκληρώθηκαν</string>
+
+    <!-- Settings feedback -->
+    <string name="settings_theme_option_system">Σύστημα</string>
+    <string name="settings_theme_option_light">Φωτεινό</string>
+    <string name="settings_theme_option_dark">Σκοτεινό</string>
+    <string name="settings_permission_declined">Η άδεια ειδοποιήσεων απορρίφθηκε — μπορείτε να την ενεργοποιήσετε στις ρυθμίσεις συστήματος οποιαδήποτε στιγμή.</string>
+    <string name="settings_test_unavailable">Ενεργοποιήστε τις ειδοποιήσεις στις ρυθμίσεις συστήματος για να δοκιμάσετε τις υπενθυμίσεις.</string>
+    <string name="settings_reset_done">Το ημερολόγιο επαναφέρθηκε — και οι 25 πόρτες τυλίχτηκαν ξανά</string>
+</resources>

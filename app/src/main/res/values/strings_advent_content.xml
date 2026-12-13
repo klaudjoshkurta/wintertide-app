@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PLACEHOLDER advent content: replace with the final copy. Greek (values-el) falls back to English until translated. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Day 1 · ACTIVITY -->
+    <string name="day_01_title">A Winter Activity</string>
+    <string name="day_01_subtitle">Something to do together today</string>
+    <string name="day_01_story">Today is for getting hands busy. Gather what you need, clear a little space, and make something festive.</string>
+    <string name="day_01_quote">The best gifts are made, not bought.</string>
+    <string name="day_01_step_1">Gather your supplies</string>
+    <string name="day_01_step_2">Make it together</string>
+    <string name="day_01_step_3">Share what you made</string>
+    <!-- Day 2 · RECIPE -->
+    <string name="day_02_title">A Seasonal Treat</string>
+    <string name="day_02_subtitle">A small recipe for a cosy afternoon</string>
+    <string name="day_02_story">Something warm is waiting in the kitchen. Follow the steps, taste as you go, and save a piece for someone else.</string>
+    <string name="day_02_quote">Good food is a warm hug for the whole table.</string>
+    <string name="day_02_step_1">Set out the ingredients</string>
+    <string name="day_02_step_2">Mix, cook and taste</string>
+    <string name="day_02_step_3">Share a plate with someone</string>
+    <!-- Day 3 · KINDNESS -->
+    <string name="day_03_title">An Act of Kindness</string>
+    <string name="day_03_subtitle">A small gesture for someone else</string>
+    <string name="day_03_story">Think of someone who could use a little light today, and do one quiet, kind thing for them.</string>
+    <string name="day_03_quote">No act of kindness, however small, is ever wasted.</string>
+    <string name="day_03_step_1">Choose who to surprise</string>
+    <string name="day_03_step_2">Do one kind thing</string>
+    <string name="day_03_step_3">Notice how it felt</string>
+    <!-- Day 4 · STORY -->
+    <string name="day_04_title">A Fireside Story</string>
+    <string name="day_04_subtitle">Settle in for a short tale</string>
+    <string name="day_04_story">Find a blanket and a quiet corner. Today\'s door opens onto a story to read aloud or alone.</string>
+    <string name="day_04_quote">Every winter night is longer with a good story.</string>
+    <string name="day_04_step_1">Find a cosy spot</string>
+    <string name="day_04_step_2">Read the story aloud</string>
+    <!-- Day 5 · MUSIC -->
+    <string name="day_05_title">A Winter Song</string>
+    <string name="day_05_subtitle">Music to warm the room</string>
+    <string name="day_05_story">Put on a favourite seasonal song, turn it up a little, and let the room fill with music.</string>
+    <string name="day_05_quote">Where words fail, music speaks.</string>
+    <string name="day_05_step_1">Pick a song</string>
+    <string name="day_05_step_2">Sing or dance along</string>
+    <string name="day_05_step_3">Add it to your winter playlist</string>
+    <!-- Day 6 · RECIPE -->
+    <string name="day_06_title">A Seasonal Treat</string>
+    <string name="day_06_subtitle">A small recipe for a cosy afternoon</string>
+    <string name="day_06_story">Something warm is waiting in the kitchen. Follow the steps, taste as you go, and save a piece for someone else.</string>
+    <string name="day_06_quote">Good food is a warm hug for the whole table.</string>
+    <string name="day_06_step_1">Set out the ingredients</string>
+    <string name="day_06_step_2">Mix, cook and taste</string>
+    <string name="day_06_step_3">Share a plate with someone</string>
+    <!-- Day 7 · ACTIVITY -->
+    <string name="day_07_title">A Winter Activity</string>
+    <string name="day_07_subtitle">Something to do together today</string>
+    <string name="day_07_story">Today is for getting hands busy. Gather what you need, clear a little space, and make something festive.</string>
+    <string name="day_07_quote">The best gifts are made, not bought.</string>
+    <string name="day_07_step_1">Gather your supplies</string>
+    <string name="day_07_step_2">Make it together</string>
+    <string name="day_07_step_3">Share what you made</string>
+    <!-- Day 8 · KINDNESS -->
+    <string name="day_08_title">An Act of Kindness</string>
+    <string name="day_08_subtitle">A small gesture for someone else</string>
+    <string name="day_08_story">Think of someone who could use a little light today, and do one quiet, kind thing for them.</string>
+    <string name="day_08_quote">No act of kindness, however small, is ever wasted.</string>
+    <string name="day_08_step_1">Choose who to surprise</string>
+    <string name="day_08_step_2">Do one kind thing</string>
+    <!-- Day 9 · ACTIVITY -->
+    <string name="day_09_title">A Winter Activity</string>
+    <string name="day_09_subtitle">Something to do together today</string>
+    <string name="day_09_story">Today is for getting hands busy. Gather what you need, clear a little space, and make something festive.</string>
+    <string name="day_09_quote">The best gifts are made, not bought.</string>
+    <string name="day_09_step_1">Gather your supplies</string>
+    <string name="day_09_step_2">Make it together</string>
+    <string name="day_09_step_3">Share what you made</string>
+    <!-- Day 10 · RECIPE -->
+    <string name="day_10_title">A Seasonal Treat</string>
+    <string name="day_10_subtitle">A small recipe for a cosy afternoon</string>
+    <string name="day_10_story">Something warm is waiting in the kitchen. Follow the steps, taste as you go, and save a piece for someone else.</string>
+    <string name="day_10_quote">Good food is a warm hug for the whole table.</string>
+    <string name="day_10_step_1">Set out the ingredients</string>
+    <string name="day_10_step_2">Mix, cook and taste</string>
+    <string name="day_10_step_3">Share a plate with someone</string>
+    <!-- Day 11 · STORY -->
+    <string name="day_11_title">A Fireside Story</string>
+    <string name="day_11_subtitle">Settle in for a short tale</string>
+    <string name="day_11_story">Find a blanket and a quiet corner. Today\'s door opens onto a story to read aloud or alone.</string>
+    <string name="day_11_quote">Every winter night is longer with a good story.</string>
+    <string name="day_11_step_1">Find a cosy spot</string>
+    <string name="day_11_step_2">Read the story aloud</string>
+    <!-- Day 12 · ACTIVITY -->
+    <string name="day_12_title">A Winter Activity</string>
+    <string name="day_12_subtitle">Something to do together today</string>
+    <string name="day_12_story">Today is for getting hands busy. Gather what you need, clear a little space, and make something festive.</string>
+    <string name="day_12_quote">The best gifts are made, not bought.</string>
+    <string name="day_12_step_1">Gather your supplies</string>
+    <string name="day_12_step_2">Make it together</string>
+    <string name="day_12_step_3">Share what you made</string>
+    <!-- Day 13 · MUSIC -->
+    <string name="day_13_title">A Winter Song</string>
+    <string name="day_13_subtitle">Music to warm the room</string>
+    <string name="day_13_story">Put on a favourite seasonal song, turn it up a little, and let the room fill with music.</string>
+    <string name="day_13_quote">Where words fail, music speaks.</string>
+    <string name="day_13_step_1">Pick a song</string>
+    <string name="day_13_step_2">Sing or dance along</string>
+    <string name="day_13_step_3">Add it to your winter playlist</string>
+    <!-- Day 14 · RECIPE -->
+    <string name="day_14_title">A Seasonal Treat</string>
+    <string name="day_14_subtitle">A small recipe for a cosy afternoon</string>
+    <string name="day_14_story">Something warm is waiting in the kitchen. Follow the steps, taste as you go, and save a piece for someone else.</string>
+    <string name="day_14_quote">Good food is a warm hug for the whole table.</string>
+    <string name="day_14_step_1">Set out the ingredients</string>
+    <string name="day_14_step_2">Mix, cook and taste</string>
+    <string name="day_14_step_3">Share a plate with someone</string>
+    <!-- Day 15 · KINDNESS -->
+    <string name="day_15_title">An Act of Kindness</string>
+    <string name="day_15_subtitle">A small gesture for someone else</string>
+    <string name="day_15_story">Think of someone who could use a little light today, and do one quiet, kind thing for them.</string>
+    <string name="day_15_quote">No act of kindness, however small, is ever wasted.</string>
+    <string name="day_15_step_1">Choose who to surprise</string>
+    <string name="day_15_step_2">Do one kind thing</string>
+    <string name="day_15_step_3">Notice how it felt</string>
+    <!-- Day 16 · ACTIVITY -->
+    <string name="day_16_title">A Winter Activity</string>
+    <string name="day_16_subtitle">Something to do together today</string>
+    <string name="day_16_story">Today is for getting hands busy. Gather what you need, clear a little space, and make something festive.</string>
+    <string name="day_16_quote">The best gifts are made, not bought.</string>
+    <string name="day_16_step_1">Gather your supplies</string>
+    <string name="day_16_step_2">Make it together</string>
+    <string name="day_16_step_3">Share what you made</string>
+    <!-- Day 17 · ACTIVITY -->
+    <string name="day_17_title">A Winter Activity</string>
+    <string name="day_17_subtitle">Something to do together today</string>
+    <string name="day_17_story">Today is for getting hands busy. Gather what you need, clear a little space, and make something festive.</string>
+    <string name="day_17_quote">The best gifts are made, not bought.</string>
+    <string name="day_17_step_1">Gather your supplies</string>
+    <string name="day_17_step_2">Make it together</string>
+    <string name="day_17_step_3">Share what you made</string>
+    <!-- Day 18 · RECIPE -->
+    <string name="day_18_title">A Seasonal Treat</string>
+    <string name="day_18_subtitle">A small recipe for a cosy afternoon</string>
+    <string name="day_18_story">Something warm is waiting in the kitchen. Follow the steps, taste as you go, and save a piece for someone else.</string>
+    <string name="day_18_quote">Good food is a warm hug for the whole table.</string>
+    <string name="day_18_step_1">Set out the ingredients</string>
+    <string name="day_18_step_2">Mix, cook and taste</string>
+    <string name="day_18_step_3">Share a plate with someone</string>
+    <!-- Day 19 · KINDNESS -->
+    <string name="day_19_title">An Act of Kindness</string>
+    <string name="day_19_subtitle">A small gesture for someone else</string>
+    <string name="day_19_story">Think of someone who could use a little light today, and do one quiet, kind thing for them.</string>
+    <string name="day_19_quote">No act of kindness, however small, is ever wasted.</string>
+    <string name="day_19_step_1">Choose who to surprise</string>
+    <string name="day_19_step_2">Do one kind thing</string>
+    <!-- Day 20 · MUSIC -->
+    <string name="day_20_title">A Winter Song</string>
+    <string name="day_20_subtitle">Music to warm the room</string>
+    <string name="day_20_story">Put on a favourite seasonal song, turn it up a little, and let the room fill with music.</string>
+    <string name="day_20_quote">Where words fail, music speaks.</string>
+    <string name="day_20_step_1">Pick a song</string>
+    <string name="day_20_step_2">Sing or dance along</string>
+    <!-- Day 21 · STORY -->
+    <string name="day_21_title">A Fireside Story</string>
+    <string name="day_21_subtitle">Settle in for a short tale</string>
+    <string name="day_21_story">Find a blanket and a quiet corner. Today\'s door opens onto a story to read aloud or alone.</string>
+    <string name="day_21_quote">Every winter night is longer with a good story.</string>
+    <string name="day_21_step_1">Find a cosy spot</string>
+    <string name="day_21_step_2">Read the story aloud</string>
+    <string name="day_21_step_3">Talk about your favourite part</string>
+    <!-- Day 22 · RECIPE -->
+    <string name="day_22_title">A Seasonal Treat</string>
+    <string name="day_22_subtitle">A small recipe for a cosy afternoon</string>
+    <string name="day_22_story">Something warm is waiting in the kitchen. Follow the steps, taste as you go, and save a piece for someone else.</string>
+    <string name="day_22_quote">Good food is a warm hug for the whole table.</string>
+    <string name="day_22_step_1">Set out the ingredients</string>
+    <string name="day_22_step_2">Mix, cook and taste</string>
+    <string name="day_22_step_3">Share a plate with someone</string>
+    <!-- Day 23 · KINDNESS -->
+    <string name="day_23_title">An Act of Kindness</string>
+    <string name="day_23_subtitle">A small gesture for someone else</string>
+    <string name="day_23_story">Think of someone who could use a little light today, and do one quiet, kind thing for them.</string>
+    <string name="day_23_quote">No act of kindness, however small, is ever wasted.</string>
+    <string name="day_23_step_1">Choose who to surprise</string>
+    <string name="day_23_step_2">Do one kind thing</string>
+    <!-- Day 24 · ACTIVITY -->
+    <string name="day_24_title">A Winter Activity</string>
+    <string name="day_24_subtitle">Something to do together today</string>
+    <string name="day_24_story">Today is for getting hands busy. Gather what you need, clear a little space, and make something festive.</string>
+    <string name="day_24_quote">The best gifts are made, not bought.</string>
+    <string name="day_24_step_1">Gather your supplies</string>
+    <string name="day_24_step_2">Make it together</string>
+    <string name="day_24_step_3">Share what you made</string>
+    <!-- Day 25 · STORY -->
+    <string name="day_25_title">A Fireside Story</string>
+    <string name="day_25_subtitle">Settle in for a short tale</string>
+    <string name="day_25_story">Find a blanket and a quiet corner. Today\'s door opens onto a story to read aloud or alone.</string>
+    <string name="day_25_quote">Every winter night is longer with a good story.</string>
+    <string name="day_25_step_1">Find a cosy spot</string>
+    <string name="day_25_step_2">Read the story aloud</string>
+    <string name="day_25_step_3">Talk about your favourite part</string>
+</resources>
